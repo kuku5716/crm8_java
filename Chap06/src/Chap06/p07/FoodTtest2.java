@@ -5,15 +5,15 @@ public class FoodTtest2 {
 	public static void main(String[] args) {
 		// 음식 정보 불러오기
 		// 소고기, 동물성, 단백질 20.2, 탄수화물 0, 지방 14, 육류
-		Food food = new Food();
+		Food food = new Food("소고기","동물성",20.2,0,14,true);
 
 		// 멤버변수 값 등록
-		food.setFoodname("소고기");
-		food.setFoodtype("동물성");
-		food.setPro(20.2);
-		food.setCar(0);
-		food.setFat(14);
-		food.setIsmeat(true);
+//		food.setFoodname("소고기");
+//		food.setFoodtype("동물성");
+//		food.setPro(20.2);
+//		food.setCar(0);
+//		food.setFat(14);
+//		food.setIsmeat(true);
 
 		// 칼로리 계산값 출력
 		System.out.printf("칼로리 : %5.2fkcal \n", food.kcal());

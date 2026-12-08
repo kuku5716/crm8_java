@@ -8,55 +8,68 @@ public class Food {
 	double car; //탄수화물
 	double fat; //지방
 	boolean ismeat; //육류여부
-
-	// 멤버함수 getter, setter
-	public String getFoodname() {
-		return foodname;
+	
+	public Food() {
+//		System.out.println("디폴트생성자");
 	}
-
-	public void setFoodname(String foodname) {
+	
+	public Food(String foodname, String foodtype, double pro, double car, double fat, boolean ismeat) {
 		this.foodname = foodname;
-	}
-
-	public String getFoodtype() {
-		return foodtype;
-	}
-
-	public void setFoodtype(String foodtype) {
 		this.foodtype = foodtype;
-	}
-
-	public double getPro() {
-		return pro;
-	}
-
-	public void setPro(double pro) {
 		this.pro = pro;
-	}
-
-	public double getCar() {
-		return car;
-	}
-
-	public void setCar(double car) {
 		this.car = car;
-	}
-
-	public double getFat() {
-		return fat;
-	}
-
-	public void setFat(double fat) {
 		this.fat = fat;
-	}
-
-	public boolean isIsmeat() {
-		return ismeat;
-	}
-
-	public void setIsmeat(boolean ismeat) {
 		this.ismeat = ismeat;
 	}
+
+	// 멤버함수 getter, setter
+//	public String getFoodname() {
+//		return foodname;
+//	}
+//
+//	public void setFoodname(String foodname) {
+//		this.foodname = foodname;
+//	}
+//
+//	public String getFoodtype() {
+//		return foodtype;
+//	}
+//
+//	public void setFoodtype(String foodtype) {
+//		this.foodtype = foodtype;
+//	}
+//
+//	public double getPro() {
+//		return pro;
+//	}
+//
+//	public void setPro(double pro) {
+//		this.pro = pro;
+//	}
+//
+//	public double getCar() {
+//		return car;
+//	}
+//
+//	public void setCar(double car) {
+//		this.car = car;
+//	}
+//
+//	public double getFat() {
+//		return fat;
+//	}
+//
+//	public void setFat(double fat) {
+//		this.fat = fat;
+//	}
+//
+//	public boolean isIsmeat() {
+//		return ismeat;
+//	}
+//
+//	public void setIsmeat(boolean ismeat) {
+//		this.ismeat = ismeat;
+//	}
 
 	// 칼로리 계산 함수(탄수화물 * 4 + 단백질 * 4 + 지방 * 9)
 	public double kcal() {

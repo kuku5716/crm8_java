@@ -30,6 +30,17 @@ public class Car {
 		// 모든 데이터가 잘 들어왔다면
 		System.out.printf("%d 번호 면허보유 소지자인 %s님이 %s %s엔진을 운전 중\n",no, name, color, type);
 	}
+	
+	public Car() {}
+	
+	public Car(String color, String type, String name, int no, boolean obstacleFlag) {
+		this.color = color;
+		this.type = type;
+		this.name = name;
+		this.no = no;
+		this.obstacleFlag = obstacleFlag;
+	}
+	
 	//setter, getter 함수
 	public String getColor() {
 		return color;
