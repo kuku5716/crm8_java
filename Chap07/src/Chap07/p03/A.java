@@ -5,10 +5,25 @@ public class A {
 	int m;
 	int n;
 	
+	//디폴트 생성자 : 디생 (생성자만큼은 클래스명같이 대문자로)
+	public A() {
+		System.out.println("디폴트 생성자");
+	}
+	//매개변수 있는 생성자 : 매생
+	public A(int m, int n) {
+		super();
+		System.out.println("매개변수 있는 생성자");
+		this.m = m;
+		this.n = n;
+	}
+	
 	//멤버함수(getter, setter)
 	public int getM() {
 		return m;
 	}
+
+
+
 	public void setM(int m) {
 		this.m = m;
 	}
