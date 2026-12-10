@@ -1,4 +1,4 @@
-package Chap10.p8;
+package Chap10.p18;
 
 public class B extends A {
 	//멤변(인멤, 정멤)
