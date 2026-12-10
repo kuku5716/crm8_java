@@ -1,0 +1,23 @@
+package Chap10.p59;
+
+public class MainTest {
+
+	public static void main(String[] args) {
+		// 문자열 비교
+		//		String a = new String("홍길동");
+		//		String b = new String("홍길동");
+		//		
+		//		System.out.println( a == b );
+		//		System.out.println( a.equals(b) );
+		
+		// A객체끼리 비교
+		A a1 = new A(20, 100, "홍길동");
+		A a2 = new A(20,100, "홍길동");
+		System.out.println(a1);
+		System.out.println(a2);
+		
+		System.out.println(a1 == a2);
+		System.out.println(a1.equals(a2));
+	}
+
+}
