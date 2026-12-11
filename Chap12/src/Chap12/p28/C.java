@@ -1,0 +1,27 @@
+package Chap12.p28;
+
+// A 인터페이스를 구현한 50명 중 1명이라고 가정 
+public class C implements A, B {
+	//멤변(인멤,정멤,(인상수,정상수:명시적초기값)
+  //생성자(디생,매생,this통합,부모생성자책임)
+	public C() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+  //멤함(인멤함,정멤함,추함,연산,겟터,셋터,오버라이딩(equals,hashcode,toString))
+	@Override
+	public void bcd() {
+		System.out.printf("B 인터페이스 추상메소드를 구현한 함수 \n");
+	}
+
+	@Override
+	public void abc() {
+		System.out.printf("A 인터페이스 추상메소드를 구현한 함수 \n");
+	}
+
+	@Override
+	public void append() {
+		A.super.append(); // A만을 부르기 위해 A를 추가, Object도 불러야 하므로 super 추가
+		System.out.printf("default 함수를 override \n");
+	}
+}
