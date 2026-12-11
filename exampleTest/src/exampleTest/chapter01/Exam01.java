@@ -29,6 +29,9 @@ public class Exam01 {
 		System.out.printf("-키: %f \n", height);
 		
 		System.out.printf("키 %fcm인 %d살 %s자 %s님 반갑습니다^^ ", height, age, gender.charAt(0), name);
+		
+		scan.close();
+		
 	}
 	
 }

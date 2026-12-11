@@ -26,6 +26,8 @@ public class Exam02 {
 		System.out.printf("나누기 몫 결과 : %d \n", divide);
 		System.out.printf("나누기 나머지 결과 : %d", mod);
 		
+		scan.close();
+		
 	}
 
 }
