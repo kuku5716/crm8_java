@@ -27,6 +27,8 @@ public class Exam05 {
 		double score = Double.parseDouble(scan.nextLine());
 		
 		System.out.printf("%d학년 %d반 %d번 %s %s의 성적은 %.2f이다", grade, ban, no, name, gender, score);
+		scan.close();
+		
 
 	}
 
