@@ -7,9 +7,9 @@ public class Exam04 {
 	public static void main(String[] args) {
 		Scanner scan = new Scanner(System.in);
 		
-		System.out.println("피연산자1 입력 : ");
+		System.out.print("피연산자1 입력 : ");
 		int num1 = Integer.parseInt(scan.nextLine());
-		System.out.println("피연산자2 입력 : ");
+		System.out.print("피연산자2 입력 : ");
 		
 		int num2 = Integer.parseInt(scan.nextLine());
 		if (!(num1 > 0 && num2 > 0)) {
