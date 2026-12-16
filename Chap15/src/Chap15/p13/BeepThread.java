@@ -15,7 +15,7 @@ public class BeepThread implements Runnable{
 				System.out.println("인터럽트예외처리");
 			}
 		}
-		
+		System.out.println("BeepThread 종료");
 	}
 	
 

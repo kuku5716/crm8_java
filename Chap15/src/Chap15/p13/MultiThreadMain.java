@@ -16,12 +16,20 @@ public class MultiThreadMain {
 		// 자 = 자
 		BeepThread run1 = new BeepThread();
 		SoundThread run2 = new SoundThread();
+		
+		// 동시 실행
 		Thread myThread1 = new Thread(run1);
 		Thread myThread2 = new Thread(run2);
 
+		// 데몬스레드 설정
+		myThread1.setDaemon(true);
+		myThread2.setDaemon(true);
+		
 		myThread1.start();
 		myThread2.start();
 
+		// 메인스레드 3초 멈춤
+		Thread.sleep(3000);
 		System.out.println("The end!");
 	}
 
