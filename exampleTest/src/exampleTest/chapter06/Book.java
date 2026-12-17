@@ -13,7 +13,7 @@ public class Book {
 	
 	public Book(String title, String publisher, String author) {
 		super();
-		this(title, publisher, author, 1, 1);
+//		this(title, publisher, author, 1, 1);
 	}
 
 	public Book(String title, String publisher, String author, int price, double discountRate) {
