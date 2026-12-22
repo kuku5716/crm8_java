@@ -8,14 +8,14 @@ public class Book {
 	private double discountRate; // 할인율
 	
 	public Book() {
-		// TODO Auto-generated constructor stub
+		super();
 	}
+	
 	
 	public Book(String title, String publisher, String author) {
 		super();
-//		this(title, publisher, author, 1, 1);
 	}
-
+	
 	public Book(String title, String publisher, String author, int price, double discountRate) {
 		super();
 		this.title = title;
@@ -66,7 +66,7 @@ public class Book {
 	}
 
 	public void inform() {
-		
+		System.out.printf("도서명 : %s 저자명 : %s 출판사 : %s 가격 : %d 할인율 : %.2f", getTitle(), getAuthor(), getPublisher(), getPrice(), getDiscountRate());
 	}
 	
 	
