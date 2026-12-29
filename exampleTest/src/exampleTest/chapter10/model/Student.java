@@ -3,6 +3,7 @@ package exampleTest.chapter10.model;
 import java.util.Objects;
 
 public class Student implements Comparable<Student>{
+	// public static final int SUBJECT_COUNT = 3;
 	private String name;
 	private int id;
 	private int kor;
@@ -29,6 +30,8 @@ public class Student implements Comparable<Student>{
 		this.kor = kor;
 		this.eng = eng;
 		this.math = math;
+		//this.total = kor + eng + math;
+		//this.avg = (double) this.total / SUBJECT_COUNT;
 	}
 	// 멤함 게터/셋터
 	public String getName() {
@@ -100,7 +103,7 @@ public class Student implements Comparable<Student>{
 			return false;
 		}
 		Student student = (Student) obj;
-		return this.name.equals(student.name) && this.id == student.id;
+		return (this.name.equals(student.name)) && (this.id == student.id);
 	}
 
 	@Override

@@ -13,8 +13,8 @@ public class StudentView {
 	
 	
 	public StudentView() {
-		sc = new StudentController();
-		scan = new Scanner(System.in);
+		this.sc = new StudentController();
+		this.scan = new Scanner(System.in);
 	}
 	
 	public void mainMenu() {
